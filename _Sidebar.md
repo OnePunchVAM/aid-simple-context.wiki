@@ -1,3 +1,8 @@
+## Reference
+* How Do I...?
+* Command List
+* Community Content
+* License
 ## Getting Started
 * What are Notes?
 * Dressing the Scene
@@ -27,11 +32,6 @@
 #### Behind the Curtain
   * How Entries are Weighted
   * Modifying the Script
-## Reference
-* How Do I...?
-* Command List
-* Community Content
-* License
 
 
 [gettingstarted]: https://github.com/myproject/wiki/Home
