@@ -1,6 +1,6 @@
 ## Reference
 * How Do I...?
-* Command List
+* [Command List](https://github.com/OnePunchVAM/aid-simple-context/wiki/Command-List)
 * Community Content
 * License
 ## Getting Started
@@ -32,8 +32,3 @@
 #### Behind the Curtain
   * How Entries are Weighted
   * Modifying the Script
-
-
-[gettingstarted]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
