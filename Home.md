@@ -27,4 +27,4 @@ More info at the official discord [here](https://discord.com/channels/6537735138
 Want to jump right in?
 <br />You can play a Harry Potter themed example world info with everything already setup [here](https://discord.com/channels/653773513857171475/717764081058185316/833599529554018364).
 
-Otherwise, head over to [Getting Started](https://github.com/OnePunchVAM/aid-simple-context/wiki/Overview) to learn more!
+Or head over to [Getting Started](https://github.com/OnePunchVAM/aid-simple-context/wiki/Overview) to learn more!
