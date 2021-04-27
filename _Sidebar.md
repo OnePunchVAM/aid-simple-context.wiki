@@ -5,7 +5,7 @@
 * License
 ## Getting Started
 * [Overview](https://github.com/OnePunchVAM/aid-simple-context/wiki/Overview)
-* What are Notes?
+* [What are Notes?](https://github.com/OnePunchVAM/aid-simple-context/wiki/What-are-Notes%3F)
 * Dressing the Scene
 * Building Your First Entry
 * Importing World Info
@@ -13,8 +13,8 @@
 * FAQ and SC1 Migration
 ## Intermediate Usage
 #### Scene and Perspective
-  * Prompt
-  * Scene Notes
+  * Global vs Scene Notes
+  * Prompts and
   * Swapping Character Control
 #### Entries and Relations
   * Main, Seen, Heard, Topic
