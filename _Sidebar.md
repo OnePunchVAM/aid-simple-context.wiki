@@ -4,7 +4,7 @@
 * Community Content
 * License
 ## Getting Started
-* [Overview] (https://github.com/OnePunchVAM/aid-simple-context/wiki/Overview)
+* [Overview](https://github.com/OnePunchVAM/aid-simple-context/wiki/Overview)
 * What are Notes?
 * Dressing the Scene
 * Building Your First Entry
